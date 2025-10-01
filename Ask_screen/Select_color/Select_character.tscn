@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://b525gv0chtlsn"]
+
+[ext_resource type="Theme" uid="uid://cehujc77cd011" path="res://Assets/Theme/Theme_select_color.tres" id="1_av71f"]
+[ext_resource type="Script" path="res://Ask_screen/Select_color/Select_character.gd" id="2_3fgkh"]
+
+[node name="SelectColor" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_av71f")
+script = ExtResource("2_3fgkh")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 250
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "QUIN PERSONATGE VOLS ESCOLLIR?"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="But_Red" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "VERMELL"
+flat = true
+
+[node name="But_Blue" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "BLAU"
+flat = true

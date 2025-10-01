@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bcu75uxuttkmw"]
+
+[node name="PowerBar" type="ProgressBar"]
+offset_right = 266.0
+offset_bottom = 27.0
+max_value = 8.0
+show_percentage = false

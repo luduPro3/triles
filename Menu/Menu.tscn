@@ -46,12 +46,16 @@ layout_mode = 2
 text = "JUGAR"
 flat = true
 
-[node name="But_settings" type="Button" parent="MarginContainer/VBoxContainer/Box_but_container"]
+[node name="But_how_to_play" type="Button" parent="MarginContainer/VBoxContainer/Box_but_container"]
 layout_mode = 2
-text = "CONFIGURACIÓ"
+text = "COM JUGAR"
 flat = true
 
 [node name="But_exit" type="Button" parent="MarginContainer/VBoxContainer/Box_but_container"]
 layout_mode = 2
 text = "SORTIR"
 flat = true
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Box_but_container/But_play" to="." method="_on_but_play_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Box_but_container/But_how_to_play" to="." method="_on_but_settings_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Box_but_container/But_exit" to="." method="_on_but_exit_pressed"]
