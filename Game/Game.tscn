@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://ba7vxivq1e4p3"]
+
+[ext_resource type="Script" path="res://Game/Game.gd" id="1_35tun"]
+[ext_resource type="PackedScene" uid="uid://hcfd6c5gs6wg" path="res://Backgrounds/Background.tscn" id="1_wut10"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_35tun")
+
+[node name="Background" parent="." instance=ExtResource("1_wut10")]
+
+[node name="Manage_player" type="Node" parent="."]
+
+[node name="Manage_minigames" type="Node" parent="."]

@@ -45,3 +45,6 @@ flat = true
 layout_mode = 2
 text = "BLAU"
 flat = true
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/But_Red" to="." method="_on_but_red_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/But_Blue" to="." method="_on_but_blue_pressed"]

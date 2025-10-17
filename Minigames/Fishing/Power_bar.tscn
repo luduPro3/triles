@@ -4,4 +4,5 @@
 offset_right = 266.0
 offset_bottom = 27.0
 max_value = 8.0
+step = 1.0
 show_percentage = false

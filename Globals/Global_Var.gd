@@ -1,3 +1,5 @@
 extends Node
 
-var device : String 
+var player_color : String 
+
+var num_dado : int = 1

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbcfpvrdpylxx"]
+
+[ext_resource type="Script" path="res://Player/Player.gd" id="1_ugela"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_hgsgo"]
+
+[node name="Player" type="Node2D"]
+script = ExtResource("1_ugela")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(85.5, 74.5)
+texture = SubResource("CanvasTexture_hgsgo")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true

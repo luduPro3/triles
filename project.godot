@@ -12,6 +12,7 @@ config_version=5
 
 config/name="Triles"
 config/version="1.0"
+run/main_scene="res://Menu/Menu.tscn"
 config/features=PackedStringArray("4.2", "GL Compatibility")
 config/icon="res://icon.svg"
 
